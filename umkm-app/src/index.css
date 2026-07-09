@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-secondary-container: #ff6b6b;
+  --color-surface-dim: #e1d9c9;
+  --color-error-container: #ffdad6;
+  --color-on-secondary-container: #6d0010;
+  --color-surface-variant: #eae2d2;
+  --color-background: #fff8ef;
+  --color-on-tertiary-fixed-variant: #004f53;
+  --color-surface-tint: #705d00;
+  --color-inverse-on-surface: #f8f0df;
+  --color-surface-container-high: #efe7d7;
+  --color-on-error: #ffffff;
+  --color-on-secondary: #ffffff;
+  --color-secondary-fixed: #ffdad8;
+  --color-on-primary-fixed: #221b00;
+  --color-on-surface: #1f1b12;
+  --color-on-tertiary-fixed: #002022;
+  --color-inverse-surface: #343025;
+  --color-on-secondary-fixed-variant: #8c1520;
+  --color-on-error-container: #93000a;
+  --color-tertiary-fixed: #70f6ff;
+  --color-surface-bright: #fff8ef;
+  --color-tertiary-container: #16f3ff;
+  --color-surface-container-highest: #eae2d2;
+  --color-on-tertiary: #ffffff;
+  --color-on-primary-fixed-variant: #554500;
+  --color-tertiary-fixed-dim: #00dce7;
+  --color-outline-variant: #d0c6ad;
+  --color-on-primary: #ffffff;
+  --color-primary-fixed: #ffe173;
+  --color-secondary-fixed-dim: #ffb3b0;
+  --color-on-secondary-fixed: #410006;
+  --color-on-primary-container: #725e00;
+  --color-primary: #705d00;
+  --color-on-surface-variant: #4d4633;
+  --color-on-tertiary-container: #006b71;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container: #f5eddd;
+  --color-primary-container: #ffd93d;
+  --color-surface: #fff8ef;
+  --color-tertiary: #00696f;
+  --color-outline: #7e7761;
+  --color-surface-container-low: #fbf3e2;
+  --color-primary-fixed-dim: #e8c426;
+  --color-inverse-primary: #e8c426;
+  --color-secondary: #ae2f34;
+  --color-error: #ba1a1a;
+  --color-on-background: #1f1b12;
+
+  --font-family-headline: "Bricolage Grotesque", sans-serif;
+  --font-family-body: "Bricolage Grotesque", sans-serif;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 1.5rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+@layer base {
+  body {
+    background-color: #fff8ef;
+    color: #1f1b12;
+    font-family: "Bricolage Grotesque", sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+.neubrutalist-shadow {
+  box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.neubrutalist-shadow-sm {
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.neubrutalist-hover:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.neubrutalist-active:active {
+  transform: translate(6px, 6px);
+  box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  vertical-align: middle;
+}
